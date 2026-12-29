@@ -1,6 +1,6 @@
 Hi, I'm Mohamed Salah 👋
 
-🤖 Automation Engineer & Frontend Developer
+🤖Agentic AI Engineer , Automation Engineer & Frontend Developer
 
 I build intelligent n8n workflows that connect tools, automate complex processes, and eliminate repetitive tasks — from advanced RAG chatbots to AI-powered multi-agent systems across WhatsApp, Telegram, and Messenger.
 
